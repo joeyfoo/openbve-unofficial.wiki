@@ -21,6 +21,8 @@ The current acceleration of the train in meters per second squared (m/s^2).
 `ReverserDriver`, `ReverserSafety`:  
 These are tokenized representations of the current reverser position as selected by the driver and as overridden by the safety system, respectively. The following tokens are used:
 
+| Value | Description | 
+| ----- | ----------- |
 | -1 | The backward position |
 | 0  | The neutral position  |
 | 1  | The forward position  |
@@ -28,12 +30,16 @@ These are tokenized representations of the current reverser position as selected
 `PowerDriver`, `PowerSafety`:  
 These are tokenized representations of the current power lever position as selected by the driver and as overridden by the safety system, respectively. The following tokens are used:
 
+| Value | Description | 
+| ----- | ----------- |
 | 0                  | Power notch 0              |
 | *positive integer* | The respective power notch |
 
 `BrakeDriver`, `BrakeSafety`:  
 These are tokenized representations of the current brake lever position as selected by the driver and as overridden by the safety system, respectively. The following tokens are used:
 
+| Value | Description | 
+| ----- | ----------- |
 | 0                  | Brake notch zero           |
 | *positive integer* | The respective brake notch |
 | -1                 | The emergency brake (EMG)  |
@@ -47,4 +53,6 @@ Please note that the automatic air brake makes use of values -1, -3, -4 and -5, 
 `Event`:  
 This is a tokenized representation of special events. Currently, there are no such events defined.
 
+| Value | Description | 
+| ----- | ----------- |
 | 0 | No event |
