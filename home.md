@@ -16,7 +16,6 @@ Please help to report all errors, mistakes, broken links, and other issues, as w
 
 ##How to play
 
-* [The main menu - How to install routes and trains](managed)
 * [The main menu - Selecting routes and trains, adjusting options and controls](mainmenu)
 * [How to drive - A quick overview on controls, ATS/ATC, signals and signs](drive)
 * [The arcade, normal and expert driving modes](modes)
@@ -27,3 +26,9 @@ Please help to report all errors, mistakes, broken links, and other issues, as w
 
 * [Command-line arguments](hidden)
 * [Working with the black box](blackbox)
+
+## The Archive
+
+**Pages that are outdated goes here.** You probably shouldn't follow these instructions. 
+
+* [The main menu - How to install routes and trains](managed)
