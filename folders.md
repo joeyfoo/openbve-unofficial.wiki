@@ -6,7 +6,8 @@ All legacy routes and trains follow a certain folder structure. This folder stru
 
 The folder structure consists of the two base folders **Railway** and **Train**. Inside Railway, there are the additional three folders **Route**, **Object** and **Sound**.
 
-* `UserData` (can be named otherwised)
+The default install directory can be found in the install directory, under `UserData\LegacyContent`. 
+* (Your add-on folder here)
     * Railway
         * Route
         * Object
