@@ -1,3 +1,7 @@
+#Installing openBVE on Linux or Mac OS X
+
+*I am not familiar with Linux. If these instructions are wrong, please help by submitting an issue or corrections*
+
 In order to install openBVE on Windows, please follow the instructions below. It is assumed that you know how to download files from the internet and how to extract ZIP files. 
 
 ##1. Create the Install Directory
@@ -17,17 +21,32 @@ Download the ZIP file and extract it to your install directory.
 
 ###Download SDL
 (`SDL.dll`)  
-Download the ZIP file and extract it to your install directory.
+Linux users should visit the [SDL homepage](http://www.libsdl.org/download-1.2.php) and download the runtime libraries matching their operating system.
+
+Mac OS X users should download [this package](http://www.libsdl.org/release/SDL-1.2.14.dmg) and then copy the `SDL.framework` directory to `/Library/Frameworks`.
 
 ###Download OpenAL
-(`OpenAL32.dll` or installed on your computer)  
-Download the ZIP file and extract it anywhere on your hard drive. It contains an installer that you should run and which will install OpenAL onto your computer.
+(`OpenAL.dll`)
+Linux users should download OpenAL via their operating system's package manager. If OpenAL is not available this way, you can likely only get OpenAL by compiling it.
 
-###Download .NET
-Please download the .NET Framework 4 Client Profile. Later versions of Windows should have this already installed. 
+Mac OS X users should use [this installer](http://connect.creativelabs.com/openal/Downloads/OpenAL_Installer_OSX.dmg) (broken link).
+
+###Download Mono
+Visit the [Mono homepage](http://www.go-mono.com/mono-downloads/download.html) and download the latest stable version of Mono matching your operating system (but at least 2.8.1). If you are given any choice, make sure that `System.Windows.Forms` and `libgdiplus` are installed.
 
 ##4. Start openBVE
 You can now start `OpenBve.exe` from your install directory and start playing.
+
+In order to do this, you have to use the terminal. Depending on your operating system and version of mono, the exact steps may vary. The following are examples of what you may need to enter in the terminal. For more information, please look up the manual of your terminal and the Mono documentation.
+
+    cd /path/where/openbve/is/installed 
+    mono OpenBve.exe
+
+    cd /path/where/openbve/is/installed 
+    /path/where/mono/is/installed/mono OpenBve.exe
+
+    cd /path/where/mono/is/installed 
+    mono /path/where/openbve/is/installed/OpenBve.exe
 
 If you have run into problems during the installation process, please see the Troubleshooting section for some commonly encountered problems.
 
