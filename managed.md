@@ -3,7 +3,7 @@
 This page is aimed at users who want to find out what **managed add-ons** are and how they work.
 
 ## Note
-**The managed add-on system is offline. This article is maintained here for archival purposes. **
+**The managed add-on system is offline. This article is maintained here for archival purposes.**
 
 ## The Problem
 
