@@ -4,7 +4,7 @@ This wiki contains all "Install and Play" pages previously available on the old 
 
 Please help to report all errors, mistakes, broken links, and other issues, as well as leave comments via GitHub Issues.  
 
-##How to install
+## How to install
 
 * [Installing openBVE on Windows](download_windows)
 * [Installing openBVE on Linux or Mac OS X](download_unix)
@@ -14,7 +14,7 @@ Please help to report all errors, mistakes, broken links, and other issues, as w
 * [Installing fonts for East Asian languages](languages)
 * [Troubleshooting](troubleshooting)
 
-##How to play
+## How to play
 
 * [The main menu - Selecting routes and trains, adjusting options and controls](mainmenu)
 * [How to drive - A quick overview on controls, ATS/ATC, signals and signs](drive)
@@ -22,7 +22,7 @@ Please help to report all errors, mistakes, broken links, and other issues, as w
 * [The scoring system](scoring)
 * [The default keyboard assignment](keyboard)
 
-##Miscellaneous
+## Miscellaneous
 
 * [Command-line arguments](hidden)
 * [Working with the black box](blackbox)
